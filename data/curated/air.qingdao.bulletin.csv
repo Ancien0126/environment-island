@@ -1,0 +1,6 @@
+﻿year,value,unit,region,source,method,reportYear
+2021,28,μg/m³,青岛市公报监测统计范围,2021 年青岛市生态环境状况公报 / 官方解读；https://www.qingdao.gov.cn/zwgk/xxgk/sthj/gkml/hygk/202206/t20220601_6090650.shtml,原始公报 PM₂.₅ 年均浓度，保留 μg/m³；不使用 AQI 跨年比较,2022
+2022,26,μg/m³,青岛市公报监测统计范围,2022 年青岛市生态环境状况公报 / 官方解读；https://www.qingdao.gov.cn/zwgk/zdgk/tjsj/hjzkgb/202305/t20230505_7172242.shtml,原始公报 PM₂.₅ 年均浓度，保留 μg/m³；不使用 AQI 跨年比较,2023
+2023,29,μg/m³,青岛市公报监测统计范围,2023 年青岛市生态环境状况公报 / 官方解读；https://www.qingdao.gov.cn/zwgk/zdgk/tjsj/hjzkgb/202406/t20240623_8091867.shtml,原始公报 PM₂.₅ 年均浓度，保留 μg/m³；不使用 AQI 跨年比较,2024
+2024,26,μg/m³,青岛市公报监测统计范围,2024 年青岛市生态环境状况公报 / 官方解读；https://www.qingdao.gov.cn/zwgk/xxgk/sthj/gkml/hygk/202506/t20250606_9623105.shtml,原始公报 PM₂.₅ 年均浓度，保留 μg/m³；不使用 AQI 跨年比较,2025
+2025,24,μg/m³,青岛市公报监测统计范围,2025 年青岛市生态环境状况公报 / 官方解读；https://www.qingdao.gov.cn/zwgk/zdgk/tjsj/hjzkgb/202606/t20260623_10640698.shtml,原始公报 PM₂.₅ 年均浓度，保留 μg/m³；不使用 AQI 跨年比较,2026

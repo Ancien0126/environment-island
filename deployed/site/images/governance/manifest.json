@@ -1,0 +1,148 @@
+{
+  "provider": "Wikimedia Commons, Unsplash, The Guardian",
+  "notes": "这些图像是生态变化的视觉示意。除明确注明同地日期对照的空气图外，成对图片来自不同地点，不代表项目数据点的原位影像，也不单独证明某项治理措施造成了指标变化。图片来源和许可在各图片说明链接及 README 中列出。",
+  "items": {
+    "fish.bay": {
+      "mode": "single",
+      "single": {
+        "file": "yangtze-porpoise.jpg",
+        "title": "长江中的江豚跃出水面"
+      }
+    },
+    "forest.slope": {
+      "mode": "pair",
+      "before": {
+        "file": "yanan-before.jpg",
+        "title": "延安治理前的黄土坡地"
+      },
+      "after": {
+        "file": "yanan-after.jpg",
+        "title": "植被恢复后的延安山坡"
+      }
+    },
+    "agri.erosion": {
+      "mode": "pair",
+      "before": {
+        "file": "erosion-before.jpg",
+        "title": "水土流失治理前的坡地"
+      },
+      "after": {
+        "file": "erosion-after.jpg",
+        "title": "水土保持后的坡地"
+      }
+    },
+    "agri.terrace": {
+      "mode": "pair",
+      "before": {
+        "file": "terrace-before.jpg",
+        "title": "梯田治理前的坡地"
+      },
+      "after": {
+        "file": "terrace-after.jpg",
+        "title": "修复后的绿色梯田"
+      }
+    },
+    "air.qingdao": {
+      "mode": "pair",
+      "before": {
+        "file": "beijing-polluted-2018.jpg",
+        "title": "烟霾天气中的城市天际线"
+      },
+      "after": {
+        "file": "beijing-clear-2018.jpg",
+        "title": "清朗天气中的城市天际线"
+      }
+    },
+    "agri.cereal": {
+      "region": "农田生长与谷物收获",
+      "note": "不同地点的黄土坡地和农田收获照片用于示意从裸露土地到作物生长的变化，不表示两张照片拍摄于同一块田。",
+      "before": {
+        "file": "loess-landscape-1987.jpg",
+        "title": "裸露黄土地貌",
+        "caption": "山西大同浑源附近，1987 年。",
+        "credit": "Till Niermann · CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Loess_landscape_china.jpg",
+        "label": "裸地景观示意"
+      },
+      "after": {
+        "file": "wheat-harvest-tanghe-2015.jpg",
+        "title": "小麦田收获现场",
+        "caption": "河南唐河小麦收获，2015 年。",
+        "credit": "Ulyssisdi · CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Tanghe_wheat_harvest_people.jpg",
+        "label": "谷物收获示意"
+      },
+      "mode": "none"
+    },
+    "agri.fertilizer": {
+      "region": "施肥与作物产量示意",
+      "note": "历史美国档案照片比较施用石灰肥与未处理的紫花苜蓿产量，不代表中国化肥用量数据或现代减肥增效成效。",
+      "before": {
+        "file": "fertilizer-untreated-yield.jpg",
+        "title": "未处理紫花苜蓿对照",
+        "label": "未处理对照",
+        "caption": "历史档案中的未处理牧草产量示意。",
+        "credit": "U.S. National Archives · 公有领域",
+        "source": "https://commons.wikimedia.org/wiki/File:Comparison_of_amount_of_alfalfa_hay_grown_with_different_types_of_fertilizer_-_NARA_-_286152.jpg"
+      },
+      "after": {
+        "file": "fertilizer-treated-yield.jpg",
+        "title": "施用石灰肥的紫花苜蓿",
+        "label": "施肥示意",
+        "caption": "历史档案中的石灰肥处理产量示意。",
+        "credit": "U.S. National Archives · 公有领域",
+        "source": "https://commons.wikimedia.org/wiki/File:Comparison_of_amount_of_alfalfa_hay_grown_with_different_types_of_fertilizer_-_NARA_-_286152.jpg"
+      },
+      "mode": "none"
+    },
+    "agri.well": {
+      "region": "地下水灌溉与农田",
+      "note": "照片分别示意干旱坡地和地下水灌溉农田，地点不相同，画面不代表华北地下水变化的原位记录。",
+      "before": {
+        "file": "loess-landscape-1987.jpg",
+        "title": "干燥坡地景观",
+        "caption": "山西大同浑源附近，1987 年。",
+        "credit": "Till Niermann · CC BY-SA 3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Loess_landscape_china.jpg",
+        "label": "干燥坡地示意"
+      },
+      "after": {
+        "file": "groundwater-irrigation-well-2025.jpg",
+        "title": "地下水灌溉设施与棉田",
+        "caption": "印度赖久尔棉田机井与灌溉管道，2025 年。",
+        "credit": "Vraj Acharya / WELL Labs · CC BY-SA 4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Borewell_pump_and_irrigation_pipes_in_a_Raichur,_India_agricultural_fields_growing_cotton.jpg",
+        "label": "地下水灌溉农田"
+      },
+      "mode": "none"
+    },
+    "agri.film": {
+      "region": "农膜覆盖栽培示意",
+      "note": "不同地点的照片用于对照农膜覆盖耕作与作物生长画面，不是农膜回收治理前后的实测对照。",
+      "before": {
+        "file": "mulch-field.jpg",
+        "title": "铺设农膜的田地",
+        "label": "农膜覆盖示意",
+        "caption": "英国农田铺设塑料覆盖膜。",
+        "credit": "Stephen Middlemiss · CC BY-SA 2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Field_under_plastic_mulch_film_-_geograph.org.uk_-_3955031.jpg"
+      },
+      "after": {
+        "file": "farm-crops-unsplash.jpg",
+        "title": "作物生长田地",
+        "label": "作物生长示意",
+        "caption": "农田作物生长示意图。",
+        "credit": "Unsplash License",
+        "source": "https://unsplash.com/license"
+      },
+      "mode": "none"
+    },
+    "agri.replenishment": {
+      "mode": "single",
+      "single": {
+        "file": "ecological-replenishment.jpg",
+        "title": "生态补水后的河道与水坝"
+      }
+    }
+  }
+}

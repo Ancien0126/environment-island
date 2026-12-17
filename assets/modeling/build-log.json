@@ -1,0 +1,33 @@
+{
+  "state": "complete",
+  "node": "v24.20.0",
+  "three": "183",
+  "seed": 726041,
+  "gridSeed": 19137,
+  "input": "原创程序几何，codex-astra-modeling.md、五份课程说明与用户提供的风格参考图",
+  "cost": 0,
+  "externalCalls": 0,
+  "target": "D:\\xxl\\作业\\大三\\可视化\\实验\\课设\\environment-island\\public\\assets\\island",
+  "hashes": {
+    "island.glb": {
+      "bytes": 4325612,
+      "sha256": "537421a3b6a430d94a00f2c630be617ce7e9a70816b0ca1cfbea1c69d349e633"
+    },
+    "fish.glb": {
+      "bytes": 37672,
+      "sha256": "e43ef0de71e47743cb8f6d608fa4c1b5f009b4a0a8a82c5b7c95db374ee71f1b"
+    },
+    "tree.glb": {
+      "bytes": 14892,
+      "sha256": "232f3879228e19b911f93550311232416b598863ef5d2cae38411fc15e5cd77b"
+    },
+    "terrace-segment.glb": {
+      "bytes": 3100,
+      "sha256": "bce3328ded27e9bf49969223bc4177126896038f27c8d744465eeffd4c368770"
+    },
+    "manifest.json": {
+      "bytes": 248390,
+      "sha256": "a67d2b08ea4a98ae0a73b1271e8100d0a706a54447339c753e30978e46b8ff00"
+    }
+  }
+}

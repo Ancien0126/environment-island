@@ -1,0 +1,172 @@
+{
+  "url": "http://127.0.0.1:64413/",
+  "source": "dist",
+  "renderer": "Edge · WebGL2 · Three.js",
+  "states": [
+    {
+      "name": "overview",
+      "counts": [
+        48,
+        272,
+        232
+      ],
+      "cells": [
+        68,
+        116
+      ],
+      "fog": 0,
+      "opacity": 0.28,
+      "drawCalls": 15
+    },
+    {
+      "name": "forest",
+      "counts": [
+        24,
+        272,
+        232
+      ],
+      "cells": [
+        68,
+        116
+      ],
+      "fog": 0,
+      "opacity": 0.28,
+      "drawCalls": 14
+    },
+    {
+      "name": "terraces",
+      "counts": [
+        24,
+        272,
+        232
+      ],
+      "cells": [
+        68,
+        116
+      ],
+      "fog": 0,
+      "opacity": 0.28,
+      "drawCalls": 14
+    },
+    {
+      "name": "bay-clear",
+      "counts": [
+        48,
+        272,
+        232
+      ],
+      "cells": [
+        68,
+        116
+      ],
+      "fog": 0,
+      "opacity": 0.28,
+      "drawCalls": 15
+    },
+    {
+      "name": "bay-turbid",
+      "counts": [
+        48,
+        272,
+        232
+      ],
+      "cells": [
+        68,
+        116
+      ],
+      "fog": 0,
+      "opacity": 0.78,
+      "drawCalls": 15
+    },
+    {
+      "name": "empty",
+      "counts": [
+        0,
+        0,
+        0
+      ],
+      "cells": [
+        68,
+        116
+      ],
+      "fog": 0,
+      "opacity": 0.28,
+      "drawCalls": 11
+    },
+    {
+      "name": "full",
+      "counts": [
+        60,
+        544,
+        464
+      ],
+      "cells": [
+        68,
+        116
+      ],
+      "fog": 0,
+      "opacity": 0.28,
+      "drawCalls": 15
+    },
+    {
+      "name": "haze",
+      "counts": [
+        48,
+        272,
+        232
+      ],
+      "cells": [
+        68,
+        116
+      ],
+      "fog": 0.0099,
+      "opacity": 0.28,
+      "drawCalls": 15
+    },
+    {
+      "name": "low-angle",
+      "counts": [
+        24,
+        136,
+        116
+      ],
+      "cells": [
+        68,
+        116
+      ],
+      "fog": 0,
+      "opacity": 0.28,
+      "drawCalls": 15
+    },
+    {
+      "name": "restored",
+      "counts": [
+        48,
+        272,
+        232
+      ],
+      "cells": [
+        68,
+        116
+      ],
+      "fog": 0,
+      "opacity": 0.28,
+      "drawCalls": 15
+    }
+  ],
+  "errors": [],
+  "files": [
+    "overview.webp",
+    "forest.webp",
+    "terraces.webp",
+    "bay-clear.webp",
+    "bay-turbid.webp",
+    "empty.webp",
+    "full.webp",
+    "haze.webp",
+    "low-angle.webp"
+  ],
+  "app": "模型已载入",
+  "fishMotion": true,
+  "status": "passed"
+}

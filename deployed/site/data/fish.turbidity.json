@@ -1,0 +1,15 @@
+{
+  "id": "fish.turbidity",
+  "title": "长江固定站点年度浊度",
+  "region": "待核定固定站点",
+  "unit": "待核定",
+  "sourceUrl": "https://www.geodata.cn/data/datadetails.html?dataguid=66000938869648&docId=3319",
+  "description": "目标采用同一固定站点及统一采样规则的年度中位数；核验前不设真实量程。",
+  "gaps": [
+    "2021–2023 年数据需要加入订单审核后获取，未下载。",
+    "元数据列举蚌埠闸、李集桥、大屈等站点，与长江干流标题有疑点，须核对真实干流站点。",
+    "浊度单位、有效覆盖及固定归一化量程尚未核定。"
+  ],
+  "status": "missing",
+  "records": []
+}

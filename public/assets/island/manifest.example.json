@@ -1,0 +1,1249 @@
+{
+  "version": "1.0.0",
+  "status": "waiting",
+  "assets": {
+    "island": "island.glb",
+    "fish": "fish.glb",
+    "tree": "tree.glb",
+    "terrace": "terrace-segment.glb"
+  },
+  "camera": {
+    "position": [
+      100,
+      85,
+      110
+    ],
+    "target": [
+      0,
+      0,
+      0
+    ],
+    "minDistance": 15,
+    "maxDistance": 260
+  },
+  "scene": {
+    "background": "#dce9eb",
+    "ambientColor": "#ffffff",
+    "ambientIntensity": 1.8,
+    "sunColor": "#ffffff",
+    "sunIntensity": 2.5,
+    "sunPosition": [
+      35,
+      65,
+      30
+    ]
+  },
+  "fish": {
+    "min": [
+      -38,
+      -5,
+      -10
+    ],
+    "max": [
+      -15,
+      -1,
+      16
+    ],
+    "scale": [
+      1,
+      1,
+      1
+    ]
+  },
+  "grids": {
+    "forest": [
+      {
+        "cellId": "r00c00",
+        "slots": []
+      },
+      {
+        "cellId": "r00c01",
+        "slots": []
+      },
+      {
+        "cellId": "r00c02",
+        "slots": []
+      },
+      {
+        "cellId": "r00c03",
+        "slots": []
+      },
+      {
+        "cellId": "r00c04",
+        "slots": []
+      },
+      {
+        "cellId": "r00c05",
+        "slots": []
+      },
+      {
+        "cellId": "r00c06",
+        "slots": []
+      },
+      {
+        "cellId": "r00c07",
+        "slots": []
+      },
+      {
+        "cellId": "r00c08",
+        "slots": []
+      },
+      {
+        "cellId": "r00c09",
+        "slots": []
+      },
+      {
+        "cellId": "r00c10",
+        "slots": []
+      },
+      {
+        "cellId": "r00c11",
+        "slots": []
+      },
+      {
+        "cellId": "r01c00",
+        "slots": []
+      },
+      {
+        "cellId": "r01c01",
+        "slots": []
+      },
+      {
+        "cellId": "r01c02",
+        "slots": []
+      },
+      {
+        "cellId": "r01c03",
+        "slots": []
+      },
+      {
+        "cellId": "r01c04",
+        "slots": []
+      },
+      {
+        "cellId": "r01c05",
+        "slots": []
+      },
+      {
+        "cellId": "r01c06",
+        "slots": []
+      },
+      {
+        "cellId": "r01c07",
+        "slots": []
+      },
+      {
+        "cellId": "r01c08",
+        "slots": []
+      },
+      {
+        "cellId": "r01c09",
+        "slots": []
+      },
+      {
+        "cellId": "r01c10",
+        "slots": []
+      },
+      {
+        "cellId": "r01c11",
+        "slots": []
+      },
+      {
+        "cellId": "r02c00",
+        "slots": []
+      },
+      {
+        "cellId": "r02c01",
+        "slots": []
+      },
+      {
+        "cellId": "r02c02",
+        "slots": []
+      },
+      {
+        "cellId": "r02c03",
+        "slots": []
+      },
+      {
+        "cellId": "r02c04",
+        "slots": []
+      },
+      {
+        "cellId": "r02c05",
+        "slots": []
+      },
+      {
+        "cellId": "r02c06",
+        "slots": []
+      },
+      {
+        "cellId": "r02c07",
+        "slots": []
+      },
+      {
+        "cellId": "r02c08",
+        "slots": []
+      },
+      {
+        "cellId": "r02c09",
+        "slots": []
+      },
+      {
+        "cellId": "r02c10",
+        "slots": []
+      },
+      {
+        "cellId": "r02c11",
+        "slots": []
+      },
+      {
+        "cellId": "r03c00",
+        "slots": []
+      },
+      {
+        "cellId": "r03c01",
+        "slots": []
+      },
+      {
+        "cellId": "r03c02",
+        "slots": []
+      },
+      {
+        "cellId": "r03c03",
+        "slots": []
+      },
+      {
+        "cellId": "r03c04",
+        "slots": []
+      },
+      {
+        "cellId": "r03c05",
+        "slots": []
+      },
+      {
+        "cellId": "r03c06",
+        "slots": []
+      },
+      {
+        "cellId": "r03c07",
+        "slots": []
+      },
+      {
+        "cellId": "r03c08",
+        "slots": []
+      },
+      {
+        "cellId": "r03c09",
+        "slots": []
+      },
+      {
+        "cellId": "r03c10",
+        "slots": []
+      },
+      {
+        "cellId": "r03c11",
+        "slots": []
+      },
+      {
+        "cellId": "r04c00",
+        "slots": []
+      },
+      {
+        "cellId": "r04c01",
+        "slots": []
+      },
+      {
+        "cellId": "r04c02",
+        "slots": []
+      },
+      {
+        "cellId": "r04c03",
+        "slots": []
+      },
+      {
+        "cellId": "r04c04",
+        "slots": []
+      },
+      {
+        "cellId": "r04c05",
+        "slots": []
+      },
+      {
+        "cellId": "r04c06",
+        "slots": []
+      },
+      {
+        "cellId": "r04c07",
+        "slots": []
+      },
+      {
+        "cellId": "r04c08",
+        "slots": []
+      },
+      {
+        "cellId": "r04c09",
+        "slots": []
+      },
+      {
+        "cellId": "r04c10",
+        "slots": []
+      },
+      {
+        "cellId": "r04c11",
+        "slots": []
+      },
+      {
+        "cellId": "r05c00",
+        "slots": []
+      },
+      {
+        "cellId": "r05c01",
+        "slots": []
+      },
+      {
+        "cellId": "r05c02",
+        "slots": []
+      },
+      {
+        "cellId": "r05c03",
+        "slots": []
+      },
+      {
+        "cellId": "r05c04",
+        "slots": []
+      },
+      {
+        "cellId": "r05c05",
+        "slots": []
+      },
+      {
+        "cellId": "r05c06",
+        "slots": []
+      },
+      {
+        "cellId": "r05c07",
+        "slots": []
+      },
+      {
+        "cellId": "r05c08",
+        "slots": []
+      },
+      {
+        "cellId": "r05c09",
+        "slots": []
+      },
+      {
+        "cellId": "r05c10",
+        "slots": []
+      },
+      {
+        "cellId": "r05c11",
+        "slots": []
+      },
+      {
+        "cellId": "r06c00",
+        "slots": []
+      },
+      {
+        "cellId": "r06c01",
+        "slots": []
+      },
+      {
+        "cellId": "r06c02",
+        "slots": []
+      },
+      {
+        "cellId": "r06c03",
+        "slots": []
+      },
+      {
+        "cellId": "r06c04",
+        "slots": []
+      },
+      {
+        "cellId": "r06c05",
+        "slots": []
+      },
+      {
+        "cellId": "r06c06",
+        "slots": []
+      },
+      {
+        "cellId": "r06c07",
+        "slots": []
+      },
+      {
+        "cellId": "r06c08",
+        "slots": []
+      },
+      {
+        "cellId": "r06c09",
+        "slots": []
+      },
+      {
+        "cellId": "r06c10",
+        "slots": []
+      },
+      {
+        "cellId": "r06c11",
+        "slots": []
+      },
+      {
+        "cellId": "r07c00",
+        "slots": []
+      },
+      {
+        "cellId": "r07c01",
+        "slots": []
+      },
+      {
+        "cellId": "r07c02",
+        "slots": []
+      },
+      {
+        "cellId": "r07c03",
+        "slots": []
+      },
+      {
+        "cellId": "r07c04",
+        "slots": []
+      },
+      {
+        "cellId": "r07c05",
+        "slots": []
+      },
+      {
+        "cellId": "r07c06",
+        "slots": []
+      },
+      {
+        "cellId": "r07c07",
+        "slots": []
+      },
+      {
+        "cellId": "r07c08",
+        "slots": []
+      },
+      {
+        "cellId": "r07c09",
+        "slots": []
+      },
+      {
+        "cellId": "r07c10",
+        "slots": []
+      },
+      {
+        "cellId": "r07c11",
+        "slots": []
+      },
+      {
+        "cellId": "r08c00",
+        "slots": []
+      },
+      {
+        "cellId": "r08c01",
+        "slots": []
+      },
+      {
+        "cellId": "r08c02",
+        "slots": []
+      },
+      {
+        "cellId": "r08c03",
+        "slots": []
+      },
+      {
+        "cellId": "r08c04",
+        "slots": []
+      },
+      {
+        "cellId": "r08c05",
+        "slots": []
+      },
+      {
+        "cellId": "r08c06",
+        "slots": []
+      },
+      {
+        "cellId": "r08c07",
+        "slots": []
+      },
+      {
+        "cellId": "r08c08",
+        "slots": []
+      },
+      {
+        "cellId": "r08c09",
+        "slots": []
+      },
+      {
+        "cellId": "r08c10",
+        "slots": []
+      },
+      {
+        "cellId": "r08c11",
+        "slots": []
+      },
+      {
+        "cellId": "r09c00",
+        "slots": []
+      },
+      {
+        "cellId": "r09c01",
+        "slots": []
+      },
+      {
+        "cellId": "r09c02",
+        "slots": []
+      },
+      {
+        "cellId": "r09c03",
+        "slots": []
+      },
+      {
+        "cellId": "r09c04",
+        "slots": []
+      },
+      {
+        "cellId": "r09c05",
+        "slots": []
+      },
+      {
+        "cellId": "r09c06",
+        "slots": []
+      },
+      {
+        "cellId": "r09c07",
+        "slots": []
+      },
+      {
+        "cellId": "r09c08",
+        "slots": []
+      },
+      {
+        "cellId": "r09c09",
+        "slots": []
+      },
+      {
+        "cellId": "r09c10",
+        "slots": []
+      },
+      {
+        "cellId": "r09c11",
+        "slots": []
+      },
+      {
+        "cellId": "r10c00",
+        "slots": []
+      },
+      {
+        "cellId": "r10c01",
+        "slots": []
+      },
+      {
+        "cellId": "r10c02",
+        "slots": []
+      },
+      {
+        "cellId": "r10c03",
+        "slots": []
+      },
+      {
+        "cellId": "r10c04",
+        "slots": []
+      },
+      {
+        "cellId": "r10c05",
+        "slots": []
+      },
+      {
+        "cellId": "r10c06",
+        "slots": []
+      },
+      {
+        "cellId": "r10c07",
+        "slots": []
+      },
+      {
+        "cellId": "r10c08",
+        "slots": []
+      },
+      {
+        "cellId": "r10c09",
+        "slots": []
+      },
+      {
+        "cellId": "r10c10",
+        "slots": []
+      },
+      {
+        "cellId": "r10c11",
+        "slots": []
+      },
+      {
+        "cellId": "r11c00",
+        "slots": []
+      },
+      {
+        "cellId": "r11c01",
+        "slots": []
+      },
+      {
+        "cellId": "r11c02",
+        "slots": []
+      },
+      {
+        "cellId": "r11c03",
+        "slots": []
+      },
+      {
+        "cellId": "r11c04",
+        "slots": []
+      },
+      {
+        "cellId": "r11c05",
+        "slots": []
+      },
+      {
+        "cellId": "r11c06",
+        "slots": []
+      },
+      {
+        "cellId": "r11c07",
+        "slots": []
+      },
+      {
+        "cellId": "r11c08",
+        "slots": []
+      },
+      {
+        "cellId": "r11c09",
+        "slots": []
+      },
+      {
+        "cellId": "r11c10",
+        "slots": []
+      },
+      {
+        "cellId": "r11c11",
+        "slots": []
+      }
+    ],
+    "terrace": [
+      {
+        "cellId": "r00c00",
+        "slots": []
+      },
+      {
+        "cellId": "r00c01",
+        "slots": []
+      },
+      {
+        "cellId": "r00c02",
+        "slots": []
+      },
+      {
+        "cellId": "r00c03",
+        "slots": []
+      },
+      {
+        "cellId": "r00c04",
+        "slots": []
+      },
+      {
+        "cellId": "r00c05",
+        "slots": []
+      },
+      {
+        "cellId": "r00c06",
+        "slots": []
+      },
+      {
+        "cellId": "r00c07",
+        "slots": []
+      },
+      {
+        "cellId": "r00c08",
+        "slots": []
+      },
+      {
+        "cellId": "r00c09",
+        "slots": []
+      },
+      {
+        "cellId": "r00c10",
+        "slots": []
+      },
+      {
+        "cellId": "r00c11",
+        "slots": []
+      },
+      {
+        "cellId": "r01c00",
+        "slots": []
+      },
+      {
+        "cellId": "r01c01",
+        "slots": []
+      },
+      {
+        "cellId": "r01c02",
+        "slots": []
+      },
+      {
+        "cellId": "r01c03",
+        "slots": []
+      },
+      {
+        "cellId": "r01c04",
+        "slots": []
+      },
+      {
+        "cellId": "r01c05",
+        "slots": []
+      },
+      {
+        "cellId": "r01c06",
+        "slots": []
+      },
+      {
+        "cellId": "r01c07",
+        "slots": []
+      },
+      {
+        "cellId": "r01c08",
+        "slots": []
+      },
+      {
+        "cellId": "r01c09",
+        "slots": []
+      },
+      {
+        "cellId": "r01c10",
+        "slots": []
+      },
+      {
+        "cellId": "r01c11",
+        "slots": []
+      },
+      {
+        "cellId": "r02c00",
+        "slots": []
+      },
+      {
+        "cellId": "r02c01",
+        "slots": []
+      },
+      {
+        "cellId": "r02c02",
+        "slots": []
+      },
+      {
+        "cellId": "r02c03",
+        "slots": []
+      },
+      {
+        "cellId": "r02c04",
+        "slots": []
+      },
+      {
+        "cellId": "r02c05",
+        "slots": []
+      },
+      {
+        "cellId": "r02c06",
+        "slots": []
+      },
+      {
+        "cellId": "r02c07",
+        "slots": []
+      },
+      {
+        "cellId": "r02c08",
+        "slots": []
+      },
+      {
+        "cellId": "r02c09",
+        "slots": []
+      },
+      {
+        "cellId": "r02c10",
+        "slots": []
+      },
+      {
+        "cellId": "r02c11",
+        "slots": []
+      },
+      {
+        "cellId": "r03c00",
+        "slots": []
+      },
+      {
+        "cellId": "r03c01",
+        "slots": []
+      },
+      {
+        "cellId": "r03c02",
+        "slots": []
+      },
+      {
+        "cellId": "r03c03",
+        "slots": []
+      },
+      {
+        "cellId": "r03c04",
+        "slots": []
+      },
+      {
+        "cellId": "r03c05",
+        "slots": []
+      },
+      {
+        "cellId": "r03c06",
+        "slots": []
+      },
+      {
+        "cellId": "r03c07",
+        "slots": []
+      },
+      {
+        "cellId": "r03c08",
+        "slots": []
+      },
+      {
+        "cellId": "r03c09",
+        "slots": []
+      },
+      {
+        "cellId": "r03c10",
+        "slots": []
+      },
+      {
+        "cellId": "r03c11",
+        "slots": []
+      },
+      {
+        "cellId": "r04c00",
+        "slots": []
+      },
+      {
+        "cellId": "r04c01",
+        "slots": []
+      },
+      {
+        "cellId": "r04c02",
+        "slots": []
+      },
+      {
+        "cellId": "r04c03",
+        "slots": []
+      },
+      {
+        "cellId": "r04c04",
+        "slots": []
+      },
+      {
+        "cellId": "r04c05",
+        "slots": []
+      },
+      {
+        "cellId": "r04c06",
+        "slots": []
+      },
+      {
+        "cellId": "r04c07",
+        "slots": []
+      },
+      {
+        "cellId": "r04c08",
+        "slots": []
+      },
+      {
+        "cellId": "r04c09",
+        "slots": []
+      },
+      {
+        "cellId": "r04c10",
+        "slots": []
+      },
+      {
+        "cellId": "r04c11",
+        "slots": []
+      },
+      {
+        "cellId": "r05c00",
+        "slots": []
+      },
+      {
+        "cellId": "r05c01",
+        "slots": []
+      },
+      {
+        "cellId": "r05c02",
+        "slots": []
+      },
+      {
+        "cellId": "r05c03",
+        "slots": []
+      },
+      {
+        "cellId": "r05c04",
+        "slots": []
+      },
+      {
+        "cellId": "r05c05",
+        "slots": []
+      },
+      {
+        "cellId": "r05c06",
+        "slots": []
+      },
+      {
+        "cellId": "r05c07",
+        "slots": []
+      },
+      {
+        "cellId": "r05c08",
+        "slots": []
+      },
+      {
+        "cellId": "r05c09",
+        "slots": []
+      },
+      {
+        "cellId": "r05c10",
+        "slots": []
+      },
+      {
+        "cellId": "r05c11",
+        "slots": []
+      },
+      {
+        "cellId": "r06c00",
+        "slots": []
+      },
+      {
+        "cellId": "r06c01",
+        "slots": []
+      },
+      {
+        "cellId": "r06c02",
+        "slots": []
+      },
+      {
+        "cellId": "r06c03",
+        "slots": []
+      },
+      {
+        "cellId": "r06c04",
+        "slots": []
+      },
+      {
+        "cellId": "r06c05",
+        "slots": []
+      },
+      {
+        "cellId": "r06c06",
+        "slots": []
+      },
+      {
+        "cellId": "r06c07",
+        "slots": []
+      },
+      {
+        "cellId": "r06c08",
+        "slots": []
+      },
+      {
+        "cellId": "r06c09",
+        "slots": []
+      },
+      {
+        "cellId": "r06c10",
+        "slots": []
+      },
+      {
+        "cellId": "r06c11",
+        "slots": []
+      },
+      {
+        "cellId": "r07c00",
+        "slots": []
+      },
+      {
+        "cellId": "r07c01",
+        "slots": []
+      },
+      {
+        "cellId": "r07c02",
+        "slots": []
+      },
+      {
+        "cellId": "r07c03",
+        "slots": []
+      },
+      {
+        "cellId": "r07c04",
+        "slots": []
+      },
+      {
+        "cellId": "r07c05",
+        "slots": []
+      },
+      {
+        "cellId": "r07c06",
+        "slots": []
+      },
+      {
+        "cellId": "r07c07",
+        "slots": []
+      },
+      {
+        "cellId": "r07c08",
+        "slots": []
+      },
+      {
+        "cellId": "r07c09",
+        "slots": []
+      },
+      {
+        "cellId": "r07c10",
+        "slots": []
+      },
+      {
+        "cellId": "r07c11",
+        "slots": []
+      },
+      {
+        "cellId": "r08c00",
+        "slots": []
+      },
+      {
+        "cellId": "r08c01",
+        "slots": []
+      },
+      {
+        "cellId": "r08c02",
+        "slots": []
+      },
+      {
+        "cellId": "r08c03",
+        "slots": []
+      },
+      {
+        "cellId": "r08c04",
+        "slots": []
+      },
+      {
+        "cellId": "r08c05",
+        "slots": []
+      },
+      {
+        "cellId": "r08c06",
+        "slots": []
+      },
+      {
+        "cellId": "r08c07",
+        "slots": []
+      },
+      {
+        "cellId": "r08c08",
+        "slots": []
+      },
+      {
+        "cellId": "r08c09",
+        "slots": []
+      },
+      {
+        "cellId": "r08c10",
+        "slots": []
+      },
+      {
+        "cellId": "r08c11",
+        "slots": []
+      },
+      {
+        "cellId": "r09c00",
+        "slots": []
+      },
+      {
+        "cellId": "r09c01",
+        "slots": []
+      },
+      {
+        "cellId": "r09c02",
+        "slots": []
+      },
+      {
+        "cellId": "r09c03",
+        "slots": []
+      },
+      {
+        "cellId": "r09c04",
+        "slots": []
+      },
+      {
+        "cellId": "r09c05",
+        "slots": []
+      },
+      {
+        "cellId": "r09c06",
+        "slots": []
+      },
+      {
+        "cellId": "r09c07",
+        "slots": []
+      },
+      {
+        "cellId": "r09c08",
+        "slots": []
+      },
+      {
+        "cellId": "r09c09",
+        "slots": []
+      },
+      {
+        "cellId": "r09c10",
+        "slots": []
+      },
+      {
+        "cellId": "r09c11",
+        "slots": []
+      },
+      {
+        "cellId": "r10c00",
+        "slots": []
+      },
+      {
+        "cellId": "r10c01",
+        "slots": []
+      },
+      {
+        "cellId": "r10c02",
+        "slots": []
+      },
+      {
+        "cellId": "r10c03",
+        "slots": []
+      },
+      {
+        "cellId": "r10c04",
+        "slots": []
+      },
+      {
+        "cellId": "r10c05",
+        "slots": []
+      },
+      {
+        "cellId": "r10c06",
+        "slots": []
+      },
+      {
+        "cellId": "r10c07",
+        "slots": []
+      },
+      {
+        "cellId": "r10c08",
+        "slots": []
+      },
+      {
+        "cellId": "r10c09",
+        "slots": []
+      },
+      {
+        "cellId": "r10c10",
+        "slots": []
+      },
+      {
+        "cellId": "r10c11",
+        "slots": []
+      },
+      {
+        "cellId": "r11c00",
+        "slots": []
+      },
+      {
+        "cellId": "r11c01",
+        "slots": []
+      },
+      {
+        "cellId": "r11c02",
+        "slots": []
+      },
+      {
+        "cellId": "r11c03",
+        "slots": []
+      },
+      {
+        "cellId": "r11c04",
+        "slots": []
+      },
+      {
+        "cellId": "r11c05",
+        "slots": []
+      },
+      {
+        "cellId": "r11c06",
+        "slots": []
+      },
+      {
+        "cellId": "r11c07",
+        "slots": []
+      },
+      {
+        "cellId": "r11c08",
+        "slots": []
+      },
+      {
+        "cellId": "r11c09",
+        "slots": []
+      },
+      {
+        "cellId": "r11c10",
+        "slots": []
+      },
+      {
+        "cellId": "r11c11",
+        "slots": []
+      }
+    ]
+  },
+  "hotspots": [
+    {
+      "id": "fish.bay",
+      "position": [
+        -25,
+        2,
+        4
+      ],
+      "label": "长江 · 江湾"
+    },
+    {
+      "id": "forest.slope",
+      "position": [
+        -6,
+        12,
+        -22
+      ],
+      "label": "延安 · 山坡"
+    },
+    {
+      "id": "agri.terrace",
+      "position": [
+        24,
+        8,
+        -1
+      ],
+      "label": "庄浪 · 梯田"
+    },
+    {
+      "id": "air.qingdao",
+      "position": [
+        10,
+        29,
+        -8
+      ],
+      "label": "青岛 · 空气"
+    }
+  ]
+}

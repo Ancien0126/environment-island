@@ -1,0 +1,186 @@
+{
+  "id": "air.qingdao",
+  "title": "青岛年度 PM₂.₅ 网格估算",
+  "region": "青岛固定陆域",
+  "unit": "μg/m³",
+  "sourceUrl": "https://zenodo.org/records/21770406",
+  "description": "ChinaHighPM₂.₅ v4 年度近地面总浓度，按青岛固定边界内共同有效陆域面积加权，单位 μg/m³。公报监测站统计为独立对照。",
+  "gaps": [
+    "已接入 2000、2005、2006、2010、2015、2020、2021、2022、2023、2024、2025 年。缺年时显示实际来源年。",
+    "固定范围用 OSM 青岛行政边界（2026-12-08，0.002° 简化）与各导入年共同有效陆域。"
+  ],
+  "status": "verified",
+  "records": [
+    {
+      "year": 2000,
+      "value": 45.57,
+      "unit": "μg/m³",
+      "region": "青岛固定陆域",
+      "source": "https://zenodo.org/records/6398971/files/CHAP_PM2.5_Y1K_2000_V4.nc?download=1",
+      "validAreaM2": 10796000000.0,
+      "method": "CHAP Y1K v4。青岛固定行政边界内的共同有效陆域。EPSG:6933 等面积 1 km 像元中心汇总，原始整数乘以 0.1。"
+    },
+    {
+      "year": 2005,
+      "value": 56.96,
+      "unit": "μg/m³",
+      "region": "青岛固定陆域",
+      "source": "https://zenodo.org/records/6398971/files/CHAP_PM2.5_Y1K_2005_V4.nc?download=1",
+      "validAreaM2": 10796000000.0,
+      "method": "CHAP Y1K v4。青岛固定行政边界内的共同有效陆域。EPSG:6933 等面积 1 km 像元中心汇总，原始整数乘以 0.1。"
+    },
+    {
+      "year": 2006,
+      "value": 61.97,
+      "unit": "μg/m³",
+      "region": "青岛固定陆域",
+      "source": "https://zenodo.org/records/6398971/files/CHAP_PM2.5_Y1K_2006_V4.nc?download=1",
+      "validAreaM2": 10796000000.0,
+      "method": "CHAP Y1K v4。青岛固定行政边界内的共同有效陆域。EPSG:6933 等面积 1 km 像元中心汇总，原始整数乘以 0.1。"
+    },
+    {
+      "year": 2010,
+      "value": 57.22,
+      "unit": "μg/m³",
+      "region": "青岛固定陆域",
+      "source": "https://zenodo.org/records/6398971/files/CHAP_PM2.5_Y1K_2010_V4.nc?download=1",
+      "validAreaM2": 10796000000.0,
+      "method": "CHAP Y1K v4。青岛固定行政边界内的共同有效陆域。EPSG:6933 等面积 1 km 像元中心汇总，原始整数乘以 0.1。"
+    },
+    {
+      "year": 2015,
+      "value": 55.41,
+      "unit": "μg/m³",
+      "region": "青岛固定陆域",
+      "source": "https://zenodo.org/records/6398971/files/CHAP_PM2.5_Y1K_2015_V4.nc?download=1",
+      "validAreaM2": 10796000000.0,
+      "method": "CHAP Y1K v4。青岛固定行政边界内的共同有效陆域。EPSG:6933 等面积 1 km 像元中心汇总，原始整数乘以 0.1。"
+    },
+    {
+      "year": 2020,
+      "value": 38.45,
+      "unit": "μg/m³",
+      "region": "青岛固定陆域",
+      "source": "https://zenodo.org/records/6398971/files/CHAP_PM2.5_Y1K_2020_V4.nc?download=1",
+      "validAreaM2": 10796000000.0,
+      "method": "CHAP Y1K v4。青岛固定行政边界内的共同有效陆域。EPSG:6933 等面积 1 km 像元中心汇总，原始整数乘以 0.1。"
+    },
+    {
+      "year": 2021,
+      "value": 34.5,
+      "unit": "μg/m³",
+      "region": "青岛固定陆域",
+      "source": "https://zenodo.org/records/6398971/files/CHAP_PM2.5_Y1K_2021_V4.nc?download=1",
+      "validAreaM2": 10796000000.0,
+      "method": "CHAP Y1K v4。青岛固定行政边界内的共同有效陆域。EPSG:6933 等面积 1 km 像元中心汇总，原始整数乘以 0.1。"
+    },
+    {
+      "year": 2022,
+      "value": 30.98,
+      "unit": "μg/m³",
+      "region": "青岛固定陆域",
+      "source": "https://zenodo.org/records/21770406/files/CHAP_PM2.5_Y1K_2022_V4.nc?download=1",
+      "validAreaM2": 10796000000.0,
+      "method": "CHAP Y1K v4。青岛固定行政边界内的共同有效陆域。EPSG:6933 等面积 1 km 像元中心汇总，原始整数乘以 0.1。"
+    },
+    {
+      "year": 2023,
+      "value": 34.13,
+      "unit": "μg/m³",
+      "region": "青岛固定陆域",
+      "source": "https://zenodo.org/records/21770406/files/CHAP_PM2.5_Y1K_2023_V4.nc?download=1",
+      "validAreaM2": 10796000000.0,
+      "method": "CHAP Y1K v4。青岛固定行政边界内的共同有效陆域。EPSG:6933 等面积 1 km 像元中心汇总，原始整数乘以 0.1。"
+    },
+    {
+      "year": 2024,
+      "value": 30.39,
+      "unit": "μg/m³",
+      "region": "青岛固定陆域",
+      "source": "https://zenodo.org/records/21770406/files/CHAP_PM2.5_Y1K_2024_V4.nc?download=1",
+      "validAreaM2": 10796000000.0,
+      "method": "CHAP Y1K v4。青岛固定行政边界内的共同有效陆域。EPSG:6933 等面积 1 km 像元中心汇总，原始整数乘以 0.1。"
+    },
+    {
+      "year": 2025,
+      "value": 29.57,
+      "unit": "μg/m³",
+      "region": "青岛固定陆域",
+      "source": "https://zenodo.org/records/21770406/files/CHAP_PM2.5_Y1K_2025_V4.nc?download=1",
+      "validAreaM2": 10796000000.0,
+      "method": "CHAP Y1K v4。青岛固定行政边界内的共同有效陆域。EPSG:6933 等面积 1 km 像元中心汇总，原始整数乘以 0.1。"
+    }
+  ],
+  "comparison": {
+    "id": "air.qingdao.bulletin",
+    "title": "青岛公报 PM₂.₅ 年均浓度",
+    "region": "青岛市公报监测统计范围",
+    "unit": "μg/m³",
+    "status": "verified",
+    "description": "2021–2025 青岛生态环境状况公报及官方发布会。独立站点统计对照；不替代固定陆域网格均值，不驱动主场景灰霾。",
+    "sourceUrl": "https://www.qingdao.gov.cn/zwgk/zdgk/tjsj/hjzkgb/",
+    "gaps": [],
+    "records": [
+      {
+        "year": 2021,
+        "value": 28,
+        "unit": "μg/m³",
+        "region": "青岛市公报监测统计范围",
+        "source": "2021 年青岛市生态环境状况公报 / 官方解读；https://www.qingdao.gov.cn/zwgk/xxgk/sthj/gkml/hygk/202206/t20220601_6090650.shtml",
+        "method": "原始公报 PM₂.₅ 年均浓度，保留 μg/m³；不使用 AQI 跨年比较",
+        "reportYear": 2022
+      },
+      {
+        "year": 2022,
+        "value": 26,
+        "unit": "μg/m³",
+        "region": "青岛市公报监测统计范围",
+        "source": "2022 年青岛市生态环境状况公报 / 官方解读；https://www.qingdao.gov.cn/zwgk/zdgk/tjsj/hjzkgb/202305/t20230505_7172242.shtml",
+        "method": "原始公报 PM₂.₅ 年均浓度，保留 μg/m³；不使用 AQI 跨年比较",
+        "reportYear": 2023
+      },
+      {
+        "year": 2023,
+        "value": 29,
+        "unit": "μg/m³",
+        "region": "青岛市公报监测统计范围",
+        "source": "2023 年青岛市生态环境状况公报 / 官方解读；https://www.qingdao.gov.cn/zwgk/zdgk/tjsj/hjzkgb/202406/t20240623_8091867.shtml",
+        "method": "原始公报 PM₂.₅ 年均浓度，保留 μg/m³；不使用 AQI 跨年比较",
+        "reportYear": 2024
+      },
+      {
+        "year": 2024,
+        "value": 26,
+        "unit": "μg/m³",
+        "region": "青岛市公报监测统计范围",
+        "source": "2024 年青岛市生态环境状况公报 / 官方解读；https://www.qingdao.gov.cn/zwgk/xxgk/sthj/gkml/hygk/202506/t20250606_9623105.shtml",
+        "method": "原始公报 PM₂.₅ 年均浓度，保留 μg/m³；不使用 AQI 跨年比较",
+        "reportYear": 2025
+      },
+      {
+        "year": 2025,
+        "value": 24,
+        "unit": "μg/m³",
+        "region": "青岛市公报监测统计范围",
+        "source": "2025 年青岛市生态环境状况公报 / 官方解读；https://www.qingdao.gov.cn/zwgk/zdgk/tjsj/hjzkgb/202606/t20260623_10640698.shtml",
+        "method": "原始公报 PM₂.₅ 年均浓度，保留 μg/m³；不使用 AQI 跨年比较",
+        "reportYear": 2026
+      }
+    ]
+  },
+  "boundary": {
+    "source": "OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/relation/3469133",
+    "version": "OSM relation 3469133; retrieved 2026-12-08; Douglas-Peucker 0.002 degrees",
+    "sha256": "4ea52a807d9f75c298bc03c71fd300815749641a2586a8ad4dbf9801401874f2",
+    "crs": "EPSG:6933",
+    "landmaskSha256": "6e48f745671e39e77aa468a2b227e0ff20e71ce5acb87b71aca6e8081c371173",
+    "resolution": 1000.0,
+    "grid": "12x12 north-to-south, west-to-east",
+    "bounds": [
+      11531000.0,
+      4245000.0,
+      11730000.0,
+      4422000.0
+    ]
+  }
+}

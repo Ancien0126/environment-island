@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN" class="island-booting">
+<head>
+  <link rel="icon" href="data:,">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#dce9eb">
+  <meta name="description" content="一座岛的环境年鉴：在同一座概念岛上探索真实环境资料，逐年比较，查阅来源。">
+  <title>一座岛的环境年鉴</title>
+  <style>
+    body{margin:0;background:#dce9eb}
+    #island-boot-cover{
+      position:fixed;inset:0;z-index:100;display:grid;place-items:center;
+      background:#dce9eb;color:#23453e;font-family:system-ui,sans-serif;text-align:center;
+      opacity:0;visibility:hidden;pointer-events:none;
+      transition:opacity .65s ease,visibility 0s linear .65s;
+    }
+    .island-booting #island-boot-cover{
+      opacity:1;visibility:visible;pointer-events:auto;transition:none;
+    }
+    .island-booting #app{visibility:hidden}
+    #island-boot-cover h1{font-size:32px;line-height:1.2;margin:0 14px 10px;letter-spacing:0}
+    #island-boot-cover p{font-size:15px;margin:0}
+    @media(max-width:600px){#island-boot-cover h1{font-size:27px}}
+    @media(prefers-reduced-motion:reduce){#island-boot-cover{transition:none}}
+  </style>
+</head>
+<body>
+  <div id="island-boot-cover" role="status">
+    <div>
+      <h1>一座岛的环境年鉴</h1>
+      <p>正在准备登岛</p>
+      <noscript>请启用 JavaScript 以进入岛屿。</noscript>
+    </div>
+  </div>
+  <div id="app"></div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

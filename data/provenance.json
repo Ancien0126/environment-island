@@ -1,0 +1,283 @@
+{
+  "verifiedDate": "2026-12-08",
+  "sources": {
+    "fish-nr7.pdf": {
+      "sha256": "bfeb4b5da9159c94fd8a70ba74987710f66676e09b8c4bce35db2016ff279c65",
+      "bytes": 22528021,
+      "localIntermediate": "work\\research\\fish-nr7.pdf",
+      "downloaded": true
+    },
+    "fish-summary.html": {
+      "sha256": "36934603063e023715bd9cecee3e200d63b2a031e8948c6557697a456276a8c6",
+      "bytes": 87330,
+      "localIntermediate": "work\\research\\fish-summary.html",
+      "downloaded": true
+    },
+    "CLCD_classificationsystem.xlsx": {
+      "source": "https://zenodo.org/records/18180184/files/CLCD_classificationsystem.xlsx?download=1",
+      "md5": "928388273874350c8d06649761e6c87b",
+      "sha256": "77072c4f35a0b43f6aeed119ad1c04956eca7d0982b61241910563f720b63e56",
+      "bytes": 9440
+    }
+  },
+  "note": "Full source downloads retained in task work/research; cropped verification evidence included. No source document modified.",
+  "qingdaoAnnualPM25": {
+    "sourceFiles": {
+      "2000": {
+        "filename": "CHAP_PM2.5_Y1K_2000_V4.nc",
+        "source": "https://zenodo.org/records/6398971/files/CHAP_PM2.5_Y1K_2000_V4.nc?download=1",
+        "md5": "c2382335a8d03bbac0be4b4bbb83f3d8",
+        "sha256": "73da7ce9df68abc5252ea050b40c40a13d226153f696ffb21ff8e2c7f5e2144e",
+        "bytes": 7315420
+      },
+      "2005": {
+        "filename": "CHAP_PM2.5_Y1K_2005_V4.nc",
+        "source": "https://zenodo.org/records/6398971/files/CHAP_PM2.5_Y1K_2005_V4.nc?download=1",
+        "md5": "7fbcc6c6641c2124e67aaf4c3157f79d",
+        "sha256": "b34c8ad8b375966e7531e945b93326deda1e3e326b79bc0297ed0373e9aa53eb",
+        "bytes": 7408525
+      },
+      "2006": {
+        "filename": "CHAP_PM2.5_Y1K_2006_V4.nc",
+        "source": "https://zenodo.org/records/6398971/files/CHAP_PM2.5_Y1K_2006_V4.nc?download=1",
+        "md5": "a5157d4888b7f150c0ef75f2b17be076",
+        "sha256": "289485a4c565fdf6c767002efb4559b00b9de8f2d78bab90cb66a87ffd8e0d4c",
+        "bytes": 7566162
+      },
+      "2010": {
+        "filename": "CHAP_PM2.5_Y1K_2010_V4.nc",
+        "source": "https://zenodo.org/records/6398971/files/CHAP_PM2.5_Y1K_2010_V4.nc?download=1",
+        "md5": "b52874277d6e376ab4d89a5f9a106471",
+        "sha256": "a50464c6a76d82fca6144bf8cfab57897ae8be892ef27b6f4c2260fc43801029",
+        "bytes": 7503054
+      },
+      "2015": {
+        "filename": "CHAP_PM2.5_Y1K_2015_V4.nc",
+        "source": "https://zenodo.org/records/6398971/files/CHAP_PM2.5_Y1K_2015_V4.nc?download=1",
+        "md5": "ba03a02bb4e4082aa993ff8387e28eaa",
+        "sha256": "d3453713b5f84b60d8d2a34a544ff2f0cc69271e78f42b1bfcda7116b56999eb",
+        "bytes": 7446260
+      },
+      "2020": {
+        "filename": "CHAP_PM2.5_Y1K_2020_V4.nc",
+        "source": "https://zenodo.org/records/6398971/files/CHAP_PM2.5_Y1K_2020_V4.nc?download=1",
+        "md5": "5ff0cdf7630f4d359e24047e4cec6e28",
+        "sha256": "4c066f08291e49e1e9058c6c61d464c27b6f96c99789423a8dfbc5dac987eb1d",
+        "bytes": 6229760
+      },
+      "2021": {
+        "filename": "CHAP_PM2.5_Y1K_2021_V4.nc",
+        "source": "https://zenodo.org/records/6398971/files/CHAP_PM2.5_Y1K_2021_V4.nc?download=1",
+        "md5": "6e4bec8415f28f69950b19dbc91b3b7a",
+        "sha256": "64ddb46f7f9fb66208dcf137c758850b8ff9ef7d0fd994bb10ee68ca4e635127",
+        "bytes": 6091181
+      },
+      "2022": {
+        "filename": "CHAP_PM2.5_Y1K_2022_V4.nc",
+        "source": "https://zenodo.org/records/21770406/files/CHAP_PM2.5_Y1K_2022_V4.nc?download=1",
+        "md5": "f484925215022c1c8e415375a5c98f0a",
+        "sha256": "f8d664abc4195bd876c30a72b392ee18d84b7f826595121f72f05f51c5a318a2",
+        "bytes": 5979398
+      },
+      "2023": {
+        "filename": "CHAP_PM2.5_Y1K_2023_V4.nc",
+        "source": "https://zenodo.org/records/21770406/files/CHAP_PM2.5_Y1K_2023_V4.nc?download=1",
+        "md5": "0e0c2b4479535e29efb6af5a27b43c2a",
+        "sha256": "7492d9f5e39087392541612b1169ba6ae7591127ae121000375089a2de5198ed",
+        "bytes": 6113568
+      },
+      "2024": {
+        "filename": "CHAP_PM2.5_Y1K_2024_V4.nc",
+        "source": "https://zenodo.org/records/21770406/files/CHAP_PM2.5_Y1K_2024_V4.nc?download=1",
+        "md5": "cb330b15ad3b93887f27e879d52704a9",
+        "sha256": "f18fc7eb838c014fcea19fa4a230374c29d46e4ef96976d98439ba26428a47aa",
+        "bytes": 6072473
+      },
+      "2025": {
+        "filename": "CHAP_PM2.5_Y1K_2025_V4.nc",
+        "source": "https://zenodo.org/records/21770406/files/CHAP_PM2.5_Y1K_2025_V4.nc?download=1",
+        "md5": "aa2695d43d6d4bee438abb2cf49a85d3",
+        "sha256": "df9b1bd5e735cc423ab9338bcda84be43a648574407e8a4f50b786e029637cd7",
+        "bytes": 5795805
+      }
+    },
+    "boundary": {
+      "source": "OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/relation/3469133",
+      "version": "OSM relation 3469133; retrieved 2026-12-08; Douglas-Peucker 0.002 degrees",
+      "sha256": "4ea52a807d9f75c298bc03c71fd300815749641a2586a8ad4dbf9801401874f2",
+      "crs": "EPSG:6933",
+      "landmaskSha256": "6e48f745671e39e77aa468a2b227e0ff20e71ce5acb87b71aca6e8081c371173",
+      "resolution": 1000.0,
+      "grid": "12x12 north-to-south, west-to-east",
+      "bounds": [
+        11531000.0,
+        4245000.0,
+        11730000.0,
+        4422000.0
+      ]
+    },
+    "boundaryFile": "data/raw/qingdao-osm-3469133.geojson",
+    "landmaskFile": "data/raw/chap-qingdao/landmask.tif",
+    "landmaskBasis": "Logical intersection of valid pixels in all imported annual ChinaHighPM2.5 land products.",
+    "loadedYears": [
+      2000,
+      2005,
+      2006,
+      2010,
+      2015,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "unloadedYears": [
+      2001,
+      2002,
+      2003,
+      2004,
+      2007,
+      2008,
+      2009,
+      2011,
+      2012,
+      2013,
+      2014,
+      2016,
+      2017,
+      2018,
+      2019
+    ],
+    "paidCost": 0
+  },
+  "zhuanglangAnnualTerrace": {
+    "source": "https://doi.org/10.5281/zenodo.17796301",
+    "archive": "data\\raw\\LoessTerrace-30_1986-2023.zip",
+    "archiveBytes": 1296214105,
+    "archiveMd5": "99ada3f966c44b1554dc6c07d182d4ec",
+    "archiveSha256": "efb4360de3b6dd5ba4178cc890d37d095eb39845637bec3b79ad5ac6ff0a3f39",
+    "boundary": {
+      "source": "OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/relation/2696782",
+      "version": "OSM relation 2696782; retrieved 2026-12-08; precision 0.00001 degrees",
+      "sha256": "21f3b3f4d39bfc79035b3a56521d3e414bb3fc6c87e6395a8fbcfdb4fe2b960e",
+      "crs": "EPSG:6933",
+      "landmaskSha256": "bd12fb5939e5b18769fda85e2f958064ae5c90a14bda57ef64ffacaf865d0577",
+      "resolution": 30.0,
+      "grid": "12x12 north-to-south, west-to-east",
+      "bounds": [
+        10205190.0,
+        4203990.0,
+        10266330.0,
+        4247970.0
+      ]
+    },
+    "boundaryFile": "data/raw/zhuanglang-osm-2696782.geojson",
+    "landmaskFile": "data/raw/loess-zhuanglang/landmask.tif",
+    "landmaskBasis": "Logical intersection of valid binary class pixels in all years 2000–2023.",
+    "loadedYears": [
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "paidCost": 0
+  },
+  "yananAnnualForest": {
+    "sourceFiles": {
+      "2000": {
+        "source": "https://zenodo.org/records/18180184/files/CLCD_v01_2000_albert.tif?download=1",
+        "filename": "CLCD_v01_2000_albert.tif",
+        "md5": "5cbb66e295e2b1f505f898b9af9aa0d0",
+        "sha256": "f276d124b2e406241855428d3ecfcab7b0810beb98ebe3001a6d24a18c1779b9",
+        "bytes": 798013972
+      },
+      "2025": {
+        "source": "https://zenodo.org/records/18180184/files/CLCD_v01_2025_albert.tif?download=1",
+        "filename": "CLCD_v01_2025_albert.tif",
+        "md5": "293d0375c282e359ccbaa98b68173cce",
+        "sha256": "184427e7334c3ea3994582bd2bf1f84b304ca3bd3f7d7c68fb15347d1ae7ffa3",
+        "bytes": 795945432
+      }
+    },
+    "boundary": {
+      "source": "OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/relation/3020001",
+      "version": "OSM relation 3020001; retrieved 2026-12-08; Douglas-Peucker 0.002 degrees",
+      "sha256": "67d792726f4d3b4e53ab2dd50fa5daca6da8f3aafe72791e877824fd77fe7ae3",
+      "crs": "EPSG:6933",
+      "landmaskSha256": "0478f8bee894da4a83b1abbbe48e3552d1074330488a8b77e6d65b7aa2024abc",
+      "resolution": 30.0,
+      "grid": "12x12 north-to-south, west-to-east",
+      "bounds": [
+        10386660.0,
+        4234680.0,
+        10666200.0,
+        4457070.0
+      ]
+    },
+    "boundaryFile": "data/raw/yanan-osm-3020001.geojson",
+    "landmaskFile": "data/raw/clcd-yanan/landmask.tif",
+    "landmaskBasis": "Valid non-water CLCD cells for all imported years.",
+    "loadedYears": [
+      2000,
+      2025
+    ],
+    "unloadedYears": [
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "paidCost": 0
+  },
+  "latestRunEnvironment": {
+    "python": "3.13.3",
+    "numpy": "2.2.5",
+    "rasterio": "1.5.2",
+    "shapely": "2.2.0",
+    "pyproj": "3.8.0",
+    "node": "24.20.0",
+    "randomSeed": null,
+    "paidCost": 0
+  }
+}

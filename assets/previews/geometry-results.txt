@@ -1,0 +1,12 @@
+✔ four self-contained GLBs, identity roots, named materials and tail pivot (0.7817ms)
+✔ forest complete grid, deterministic slots and contact with exported triangles (313.3161ms)
+✔ terrace complete grid, deterministic slots and contact with exported triangles (263.0498ms)
+✔ fish envelope clears the exported riverbed and surface throughout the swim box (98.961ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 783.1057

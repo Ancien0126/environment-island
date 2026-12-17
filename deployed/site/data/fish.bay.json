@@ -1,0 +1,69 @@
+{
+  "id": "fish.bay",
+  "title": "长江干流监测点位单位捕捞量 / 单位资源量",
+  "unit": "kg",
+  "region": "长江干流监测点位",
+  "status": "verified",
+  "description": "2021–2024 年国家报告表列单位捕捞量，2025 年公报称单位资源量，按可比 kg 指标衔接；监测努力量细节未完全列出，不能解释为总资源量。折线只连接真实资料年，不进行年度插值。示意鱼数量不是实测尾数。",
+  "sourceUrl": "https://cdn.climatepolicyradar.org/navigator/CHN/2026/china-7th-national-report-nr7-2026_4cb05024b160b272e39b20bfea9fab6c.pdf#page=147",
+  "gaps": [
+    "2020 年无独立原表，按 2025 年 2.4 kg 为 2020 年两倍换算；保留公报报告精度。",
+    "跨报告监测点位与捕捞努力量的完整说明尚未取得，图表标出口径衔接假设。"
+  ],
+  "records": [
+    {
+      "year": 2020,
+      "value": 1.2,
+      "unit": "kg",
+      "region": "长江干流监测点位",
+      "source": "长江流域水生生物资源及生境状况公报（2025 年），2026-04-08 官方转载；https://nyncw.cq.gov.cn/zwxx_161/ywxx/202604/t20260408_15596444.html",
+      "method": "由 2025 年公报换算：2.4 kg ÷ 2 = 1.2 kg，非 2020 年原表直接值",
+      "reportYear": 2026
+    },
+    {
+      "year": 2021,
+      "value": 1.5,
+      "unit": "kg",
+      "region": "长江干流监测点位",
+      "source": "中国第七次生物多样性国家报告（2026），PDF 第 147–148 页，长江干流监测点位单位捕捞量；https://cdn.climatepolicyradar.org/navigator/CHN/2026/china-7th-national-report-nr7-2026_4cb05024b160b272e39b20bfea9fab6c.pdf#page=147",
+      "method": "国家报告表中原始值（公斤）",
+      "reportYear": 2026
+    },
+    {
+      "year": 2022,
+      "value": 1.8,
+      "unit": "kg",
+      "region": "长江干流监测点位",
+      "source": "中国第七次生物多样性国家报告（2026），PDF 第 147–148 页，长江干流监测点位单位捕捞量；https://cdn.climatepolicyradar.org/navigator/CHN/2026/china-7th-national-report-nr7-2026_4cb05024b160b272e39b20bfea9fab6c.pdf#page=147",
+      "method": "国家报告表中原始值（公斤）",
+      "reportYear": 2026
+    },
+    {
+      "year": 2023,
+      "value": 2.1,
+      "unit": "kg",
+      "region": "长江干流监测点位",
+      "source": "中国第七次生物多样性国家报告（2026），PDF 第 147–148 页，长江干流监测点位单位捕捞量；https://cdn.climatepolicyradar.org/navigator/CHN/2026/china-7th-national-report-nr7-2026_4cb05024b160b272e39b20bfea9fab6c.pdf#page=147",
+      "method": "国家报告表中原始值（公斤）",
+      "reportYear": 2026
+    },
+    {
+      "year": 2024,
+      "value": 2.3,
+      "unit": "kg",
+      "region": "长江干流监测点位",
+      "source": "中国第七次生物多样性国家报告（2026），PDF 第 147–148 页，长江干流监测点位单位捕捞量；https://cdn.climatepolicyradar.org/navigator/CHN/2026/china-7th-national-report-nr7-2026_4cb05024b160b272e39b20bfea9fab6c.pdf#page=147",
+      "method": "国家报告表中原始值（公斤）",
+      "reportYear": 2026
+    },
+    {
+      "year": 2025,
+      "value": 2.4,
+      "unit": "kg",
+      "region": "长江干流监测点位",
+      "source": "长江流域水生生物资源及生境状况公报（2025 年），2026-04-08 官方转载；https://nyncw.cq.gov.cn/zwxx_161/ywxx/202604/t20260408_15596444.html",
+      "method": "2025 年公报单位资源量原始值（千克）",
+      "reportYear": 2026
+    }
+  ]
+}

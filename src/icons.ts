@@ -1,0 +1,20 @@
+const paths:Record<string,string>={
+ fish:'<path d="M4 12c4-8 10-8 14 0-4 8-10 8-14 0Zm14 0 4-4v8l-4-4Z"/><circle cx="8" cy="11" r=".8"/>',
+ tree:'<path d="M12 3 5 12h3l-4 5h16l-4-5h3L12 3Zm0 14v5"/>',
+ terrace:'<path d="M3 19h18M5 15h15M8 11h11M11 7h7M14 3h3"/>',
+ air:'<path d="M3 8h12a3 3 0 1 0-3-3M3 12h16a3 3 0 1 1-3 3M3 16h7a3 3 0 1 1-3 3"/>',
+ water:'<path d="M12 3c-2 4-7 8-7 12a7 7 0 0 0 14 0c0-4-5-8-7-12ZM8 15a4 4 0 0 0 4 4"/>',
+ chart:'<path d="M4 3v17h17M8 15l4-6 4 3 5-7"/>',
+ layers:'<path d="m12 3 10 5-10 5L2 8l10-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/>',
+ home:'<path d="m3 11 9-8 9 8M6 9v12h12V9M10 21v-7h4v7"/>',
+ info:'<circle cx="12" cy="12" r="9"/><path d="M12 10v7M12 7v.1"/>',
+ close:'<path d="m6 6 12 12M6 18 18 6"/>',
+ plus:'<path d="M12 5v14M5 12h14"/>',minus:'<path d="M5 12h14"/>',
+ play:'<path d="m8 4 12 8-12 8V4Z"/>',pause:'<path d="M8 4v16M16 4v16"/>',
+ prev:'<path d="m15 6-6 6 6 6"/>',next:'<path d="m9 6 6 6-6 6"/>',
+ download:'<path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/>',
+ compass:'<circle cx="12" cy="12" r="9"/><path d="m15 9-2 4-4 2 2-4 4-2Z"/>',
+ refresh:'<path d="M20 10a8 8 0 1 0-1 7M20 4v6h-6"/>',
+ island:'<path d="m3 16 5-5 4 3 4-7 5 9M2 19c3 2 5-2 8 0s5-2 8 0 4 0 4 0M16 7V3m-3 3 3-3 3 3"/>',
+};
+export const icon=(name:string)=>`<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name]??paths.info}</svg>`;
